@@ -1,0 +1,363 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>رفاه فرنیچر | REFAH FURNITURE</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- منوی سایت -->
+    <header id="header">
+        <nav>
+            <div class="logo">
+                رفاه فرنیچر
+            </div>
+
+            <ul>
+                <li><a href="#home">خانه</a></li>
+                <li><a href="#products">محصولات</a></li>
+                <li><a href="#about">درباره ما</a></li>
+                <li><a href="#gallery">گالری تصاویر</a></li>
+                <li><a href="#contact">تماس با ما</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- صفحه اصلی -->
+    <main>
+
+        <section id="home">
+            <h1>به رفاه فرنیچر خوش آمدید</h1>
+            <p>زیبایی، کیفیت و آرامش در خانه و دفتر شما</p>
+            <a href="#products">مشاهده محصولات</a>
+        </section>
+
+        <!-- محصولات -->
+        <section id="products">
+            <h2>محصولات ما</h2>
+        </section>
+
+        <!-- درباره ما -->
+        <section id="about">
+            <h2>درباره رفاه فرنیچر</h2>
+        </section>
+
+        <!-- گالری -->
+        <section id="gallery">
+            <h2>گالری تصاویر</h2>
+        </section>
+
+        <!-- تماس -->
+        <section id="contact">
+            <h2>تماس با ما</h2>
+        </section>
+
+    </main>
+
+    <footer>
+        © 2026 Refah Furniture
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+<header id="header">
+
+    <nav class="navbar">
+
+        <div class="logo">
+            REFAH <span>FURNITURE</span>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="باز کردن منو"
+                aria-expanded="false">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">خانه</a></li>
+            <li><a href="#products">محصولات</a></li>
+            <li><a href="#about">درباره ما</a></li>
+            <li><a href="#gallery">گالری تصاویر</a></li>
+            <li><a href="#contact">تماس با ما</a></li>
+        </ul>
+
+        <div class="social-links">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="WhatsApp">W</a>
+            <a href="#" aria-label="Telegram">T</a>
+            <a href="#" aria-label="YouTube">▶</a>
+        </div>
+
+    </nav>
+
+</header>
+
+
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <div class="hero-logo">
+            رفاه
+            <span>FURNITURE</span>
+        </div>
+
+        <h1>رفاه فرنیچر</h1>
+
+        <h2>REFAH FURNITURE</h2>
+
+        <p>
+            زیبایی، کیفیت و آرامش در خانه و دفتر شما
+        </p>
+
+        <a href="#contact" class="hero-button">
+            همین حالا با ما تماس شوید
+        </a>
+
+    </div>
+
+    <div class="discount">
+        <strong>10%</strong>
+        <span>تخفیف ویژه</span>
+    </div>
+
+</section>
+
+
+<section id="products" class="products-section">
+
+    <h2>محصولات رفاه فرنیچر</h2>
+
+    <p class="products-description">
+        بهترین کیفیت، طراحی زیبا و قیمت مناسب
+    </p>
+
+    <div class="products-container">
+
+        <div class="product-card">
+            <img src="products/sofa.jpg" alt="مبل مدرن">
+            <h3>مبل چوک و کوچ</h3>
+            <p>طراحی مدرن و راحت</p>
+            <a href="#contact">سفارش محصول</a>
+        </div>
+
+        <div class="product-card">
+            <img src="products/dining.jpg" alt="میز و چوکی">
+            <h3>میز و چوکی</h3>
+            <p>زیبا و با کیفیت</p>
+            <a href="#contact">سفارش محصول</a>
+        </div>
+
+        <div class="product-card">
+            <img src="products/royal.jpg" alt="مبل سلطنتی">
+            <h3>مبل سلطنتی</h3>
+            <p>طراحی کلاسیک و لوکس</p>
+            <a href="#contact">سفارش محصول</a>
+        </div>
+
+        <div class="product-card">
+            <img src="products/bed.jpg" alt="تخت خواب">
+            <h3>تخت خواب</h3>
+            <p>آرامش و زیبایی اتاق شما</p>
+            <a href="#contact">سفارش محصول</a>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <div class="hero-logo">
+            رفاه
+            <span>FURNITURE</span>
+        </div>
+
+        <h1>رفاه فرنیچر</h1>
+
+        <h2>REFAH FURNITURE</h2>
+
+        <p>
+            زیبایی، کیفیت و آرامش در خانه و دفتر شما
+        </p>
+
+        <a href="#contact" class="hero-button">
+            همین حالا با ما تماس شوید
+        </a>
+
+    </div>
+
+    <div class="discount">
+        <strong>10%</strong>
+        <span>تخفیف ویژه</span>
+    </div>
+
+</section>
+
+
+<section id="gallery" class="gallery-section">
+
+    <h2>گالری تصاویر رفاه فرنیچر</h2>
+
+    <p class="gallery-description">
+        نگاهی به زیبایی و کیفیت محصولات ما
+    </p>
+
+    <div class="gallery-container">
+
+        <div class="gallery-item">
+            <img src="products/sofa.jpg"
+                 alt="مبل مدرن"
+                 class="gallery-photo">
+            <h3>مبل مدرن</h3>
+        </div>
+
+        <div class="gallery-item">
+            <img src="products/royal.jpg"
+                 alt="مبل سلطنتی"
+                 class="gallery-photo">
+            <h3>مبل سلطنتی</h3>
+        </div>
+
+        <div class="gallery-item">
+            <img src="products/dining.jpg"
+                 alt="میز و چوکی"
+                 class="gallery-photo">
+            <h3>میز و چوکی</h3>
+        </div>
+
+        <div class="gallery-item">
+            <img src="products/bed.jpg"
+                 alt="تخت خواب"
+                 class="gallery-photo">
+            <h3>تخت خواب</h3>
+        </div>
+
+    </div>
+
+    <div id="imageModal" class="image-modal">
+        <button id="closeModal" aria-label="بستن">×</button>
+        <img id="modalImage" alt="تصویر بزرگ محصول">
+    </div>
+
+</section>
+
+
+
+<section id="contact" class="contact-section">
+
+    <h2>تماس با رفاه فرنیچر</h2>
+
+    <p class="contact-description">
+        برای سفارش محصولات با ما در ارتباط شوید.
+    </p>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+
+            <h3>اطلاعات تماس</h3>
+
+            <div class="contact-box">
+                <span>📞 شماره تماس</span>
+                <p>شماره خود را اینجا وارد کنید</p>
+            </div>
+
+            <div class="contact-box">
+                <span>📍 آدرس فروشگاه</span>
+                <p>کابل، شهرک حاجی نبی</p>
+            </div>
+
+            <div class="contact-box">
+                <span>💬 واتساپ</span>
+                <a href="https://wa.me/93700000000"
+                   target="_blank">
+                   ارتباط در واتساپ
+                </a>
+            </div>
+
+        </div>
+
+        <div class="contact-form">
+
+            <h3>برای ما پیام بفرستید</h3>
+
+            <form id="contactForm">
+
+                <input type="text"
+                       id="customerName"
+                       placeholder="نام شما"
+                       required>
+
+                <input type="tel"
+                       id="customerPhone"
+                       placeholder="شماره تماس"
+                       required>
+
+                <textarea id="customerMessage"
+                          placeholder="پیام شما..."
+                          required></textarea>
+
+                <button type="submit">
+                    ارسال پیام
+                </button>
+
+                <p id="formStatus"></p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- دکمه بازگشت به بالا -->
+<button id="backToTop" aria-label="بازگشت به بالا">
+    ↑
+</button>
+
+<!-- ساعت سایت -->
+<div class="live-clock">
+    ساعت:
+    <span id="clock">00:00:00</span>
+</div>
+
+<!-- لودر سایت -->
+<div id="loader">
+    <div class="loader-logo">REFAH</div>
+    <p>REFAH FURNITURE</p>
+    <div class="loader-circle"></div>
+</div>
+
+
+<meta name="description"
+content="رفاه فرنیچر؛ تولید و عرضه مبلمان مدرن و سلطنتی در کابل افغانستان.">
+
+<meta name="keywords"
+content="رفاه فرنیچر, مبل, کوچ, چوکی, مبلمان کابل">
+
+<meta name="author" content="REFAH FURNITURE">
+
+<meta name="theme-color" content="#080808">
+
+<meta property="og:title"
+content="REFAH FURNITURE">
+
+<meta property="og:description"
+content="زیبایی، کیفیت و آرامش در خانه شما">
+
+
