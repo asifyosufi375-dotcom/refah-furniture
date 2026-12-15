@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="رفاه فرنیچر؛ طراحی و ساخت مبلمان سلطنتی و مدرن در کابل افغانستان.">
+  <meta name="theme-color" content="#0b0b0b">
+  <title>رفاه فرنیچر | Refah Furniture</title>
+  <style>
+    :root{--gold:#d6ad55;--gold2:#f4d98e;--black:#090909;--panel:#151515;--muted:#b9b3a6}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--black);color:#fff;font-family:Tahoma,Arial,sans-serif;line-height:1.9}
+    a{color:inherit;text-decoration:none}
+    .container{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:20;background:#090909ed;border-bottom:1px solid #d6ad5540;backdrop-filter:blur(12px)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:13px 0}
+    .brand{font-size:21px;font-weight:900;color:var(--gold2);letter-spacing:.3px}
+    .brand small{display:block;font-size:10px;letter-spacing:3px;color:#fff;direction:ltr;text-align:right;line-height:1.3}
+    nav{display:flex;gap:22px;align-items:center;font-size:14px}
+    nav a:hover{color:var(--gold2)}
+    .btn{display:inline-block;padding:10px 20px;border-radius:7px;background:linear-gradient(135deg,var(--gold2),#b88932);color:#17120a;font-weight:800;border:0}
+    .hero{min-height:610px;display:grid;align-items:center;background:linear-gradient(90deg,#090909 3%,#090909d9 45%,#09090945),url('https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1800&q=85') center/cover}
+    .hero-content{max-width:620px;padding:90px 0}
+    .eyebrow{color:var(--gold2);font-weight:bold;letter-spacing:2px}
+    h1{font-size:clamp(36px,6vw,66px);line-height:1.35;margin:12px 0}
+    h1 span,.gold{color:var(--gold2)}
+    .hero p{font-size:17px;color:#e0ddd5;max-width:560px}
+    section{padding:76px 0}
+    .section-title{text-align:center;margin-bottom:38px}
+    .section-title h2{font-size:clamp(26px,4vw,38px);margin:0 0 8px}
+    .section-title p{color:var(--muted);margin:0}
+    .line{width:65px;height:3px;background:var(--gold);margin:13px auto}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .card{background:var(--panel);border:1px solid #d6ad5530;border-radius:13px;overflow:hidden;transition:.25s}
+    .card:hover{transform:translateY(-6px);border-color:var(--gold)}
+    .card img{width:100%;height:220px;object-fit:cover;display:block}
+    .card-body{padding:18px}
+    .card h3{color:var(--gold2);margin:0 0 5px}
+    .card p{color:var(--muted);margin:0;font-size:14px}
+    .about{background:linear-gradient(135deg,#17130c,#0b0b0b 65%)}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}
+    .about img{width:100%;height:370px;object-fit:cover;border-radius:14px;border:1px solid #d6ad5560}
+    .about h2{font-size:34px;margin:0 0 12px}
+    .features{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:22px}
+    .feature{padding:12px;border-right:3px solid var(--gold);background:#ffffff08;border-radius:5px}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+    .gallery img{width:100%;height:210px;object-fit:cover;border-radius:10px;border:1px solid #d6ad5540}
+    .contact{background:#111}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+    .contact-box{background:#191919;border:1px solid #d6ad5540;border-radius:12px;padding:24px}
+    .contact-box h3{color:var(--gold2);margin-top:0}
+    .contact-box p{color:#ddd}
+    footer{padding:25px 0;text-align:center;color:#aaa;border-top:1px solid #d6ad5530;font-size:13px}
+    .whatsapp{position:fixed;bottom:18px;left:18px;z-index:30;background:#1fae61;color:white;border-radius:50px;padding:11px 17px;font-weight:bold;box-shadow:0 5px 25px #0008}
+    @media(max-width:760px){
+      .nav{flex-wrap:wrap}.brand{font-size:19px}nav{order:3;width:100%;justify-content:space-between;gap:8px;font-size:12px}
+      .nav>.btn{font-size:12px;padding:8px 12px}
+      .hero{min-height:540px;background-position:58% center}.hero-content{padding:75px 0}
+      .cards{grid-template-columns:1fr}.about-grid,.contact-grid{grid-template-columns:1fr}
+      .about img{height:260px}.gallery{grid-template-columns:repeat(2,1fr)}.gallery img{height:145px}
+      section{padding:55px 0}
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#home">رفاه فرنیچر<small>REFAH FURNITURE</small></a>
+    <nav>
+      <a href="#home">خانه</a><a href="#products">محصولات</a><a href="#about">درباره ما</a><a href="#gallery">گالری</a><a href="#contact">تماس</a>
+    </nav>
+    <a class="btn" href="tel:0773413852">تماس با ما</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <div class="eyebrow">زیبایی در طراحی، کیفیت در ساخت</div>
+        <h1>خانه‌تان را با <span>رفاه</span> زیباتر کنید</h1>
+        <p>مبلمان سلطنتی و مدرن با طراحی شیک و ساخت باکیفیت؛ برای خانه‌هایی که زیبایی و راحتی در آن‌ها اهمیت دارد.</p>
+        <a class="btn" href="#products">دیدن محصولات</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="container">
+      <div class="section-title"><h2>محصولات <span class="gold">ما</span></h2><div class="line"></div><p>برای هر سلیقه، انتخابی زیبا و ماندگار</p></div>
+      <div class="cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=80" alt="مبلمان شیک">
+          <div class="card-body"><h3>مبل‌های سلطنتی</h3><p>طرح‌های کلاسیک و مجلل برای فضای پذیرایی شما.</p></div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=80" alt="مبل مدرن">
+          <div class="card-body"><h3>مبل‌های مدرن</h3><p>طراحی ساده، امروزی و راحت برای زندگی روزمره.</p></div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=900&q=80" alt="میز و چوکی">
+          <div class="card-body"><h3>میز و چوکی</h3><p>هماهنگ با سبک خانه و دکوراسیون دلخواه شما.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div>
+        <div class="eyebrow">درباره کارخانه</div>
+        <h2>رفاه فرنیچر؛ <span class="gold">هنر ساختن زیبایی</span></h2>
+        <p>رفاه فرنیچر با تمرکز بر طراحی زیبا، کیفیت ساخت و رضایت مشتری، در زمینه تولید و عرضه مبلمان سلطنتی و مدرن فعالیت می‌کند. هدف ما ساخت محصولاتی است که خانه شما را زیباتر و فضای زندگی‌تان را راحت‌تر سازد.</p>
+        <div class="features">
+          <div class="feature">✦ طراحی لوکس و مدرن</div><div class="feature">✦ توجه به کیفیت ساخت</div>
+          <div class="feature">✦ تنوع در مدل‌ها</div><div class="feature">✦ احترام به سلیقه مشتری</div>
+        </div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1100&q=85" alt="فضای داخلی و مبلمان">
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="container">
+      <div class="section-title"><h2>گالری <span class="gold">تصاویر</span></h2><div class="line"></div><p>نمونه‌هایی از سبک‌های مبلمان و دکوراسیون</p></div>
+      <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=700&q=80" alt="نمونه مبلمان ۱">
+        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=700&q=80" alt="نمونه مبلمان ۲">
+        <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=700&q=80" alt="نمونه مبلمان ۳">
+        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=700&q=80" alt="نمونه مبلمان ۴">
+        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=700&q=80" alt="نمونه مبلمان ۵">
+        <img src="https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?auto=format&fit=crop&w=700&q=80" alt="نمونه مبلمان ۶">
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-title"><h2>با ما <span class="gold">در تماس شوید</span></h2><div class="line"></div><p>برای معلومات بیشتر و سفارش، با ما تماس بگیرید.</p></div>
+      <div class="contact-grid">
+        <div class="contact-box"><h3>اطلاعات تماس</h3><p>📞 شماره تماس: <a href="tel:0773413852" dir="ltr">0773413852</a></p><p>📍 آدرس: کابل، شهرک حاجی نبی، پارک امید سبز</p><a class="btn" href="https://wa.me/93773413852" target="_blank" rel="noopener">پیام در واتساپ</a></div>
+        <div class="contact-box"><h3>رفاه فرنیچر</h3><p>برای دیدن مدل‌ها و دریافت معلومات درباره محصولات، از راه تماس یا واتساپ با ما ارتباط بگیرید.</p><a class="btn" href="tel:0773413852">تماس مستقیم</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="container">© 2026 رفاه فرنیچر — تمام حقوق محفوظ است.</div></footer>
+<a class="whatsapp" href="https://wa.me/93773413852" target="_blank" rel="noopener">واتساپ</a>
+</body>
+</html>
